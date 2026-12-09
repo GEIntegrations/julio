@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria Pão Dourado - Clube Fidelidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Padaria Artesanal Pão Dourado</h1>
+        <p>Cadastre-se para receber encomendas e descontos exclusivos</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="conteudo.html">Nossa Arte</a>
+        <a href="dados.html">Cardápio e Preços</a>
+        <a href="cadastro.html">Clube Fidelidade</a>
+        <a href="contato.html">Localização</a>
+    </nav>
+
+    <main>
+        <h2>Cadastro no Clube Pão Dourado</h2>
+        <p>Preencha os campos abaixo para acumular pontos a cada compra e receber avisos de fornadas especiais.</p>
+
+        <form id="formCadastro" novalidate>
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+                
+                <label for="nome">Nome Completo *</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+
+                <label for="email">E-mail *</label>
+                <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+
+                <label for="senha">Crie uma Senha (mínimo 6 caracteres) *</label>
+                <input type="password" id="senha" name="senha" placeholder="******" required>
+
+                <label for="telefone">Telefone / WhatsApp *</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(61) 99999-9999" required>
+
+                <label for="nascimento">Data de Nascimento (HTML5 Date) *</label>
+                <input type="date" id="nascimento" name="nascimento" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferências de Consumo</legend>
+
+                <label for="quantidade">Quantas vezes por semana você compra pães? (HTML5 Number)</label>
+                <input type="number" id="quantidade" name="quantidade" min="1" max="14" value="3">
+
+                <label for="corEmbalagem">Cor preferida para caixa de presente (HTML5 Color)</label>
+                <input type="color" id="corEmbalagem" name="corEmbalagem" value="#8d6e63">
+
+                <label for="produtoFavorito">Categoria Favorita</label>
+                <select id="produtoFavorito" name="produtoFavorito">
+                    <option value="">-- Selecione uma opção --</option>
+                    <option value="paes">Pães de Fermentação Natural</option>
+                    <option value="folhados">Folhados e Croissants</option>
+                    <option value="doces">Confeitaria e Bolos</option>
+                    <option value="cafes">Cafés Especiais</option>
+                </select>
+
+                <label>Turno preferido para retirada:</label>
+                <div class="opcoes-inline">
+                    <label><input type="radio" name="turno" value="manha" checked> Manhã</label>
+                    <label><input type="radio" name="turno" value="tarde"> Tarde</label>
+                    <label><input type="radio" name="turno" value="noite"> Noite</label>
+                </div>
+
+                <label>Notificações desejadas:</label>
+                <div class="opcoes-inline">
+                    <label><input type="checkbox" name="notif" value="whatsapp" checked> WhatsApp</label>
+                    <label><input type="checkbox" name="notif" value="email"> E-mail</label>
+                    <label><input type="checkbox" name="notif" value="sms"> SMS</label>
+                </div>
+
+                <label for="observacoes">Observações ou Restrições Alimentares</label>
+                <textarea id="observacoes" name="observacoes" rows="3" placeholder="Ex: Alergia a nozes, preferência por casca mais escura..."></textarea>
+            </fieldset>
+
+            <div style="display: flex; gap: 10px;">
+                <button type="submit">Finalizar Cadastro</button>
+                <button type="reset" style="background-color: #8d6e63;">Limpar Campos</button>
+            </div>
+        </form>
+
+        <div id="mensagemFeedback" style="margin-top: 15px; font-weight: bold;"></div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Padaria Pão Dourado - Projeto Final Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

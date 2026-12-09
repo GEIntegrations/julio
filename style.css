@@ -1,0 +1,163 @@
+/* Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fdf8f2;
+    color: #3e2723;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Cabeçalho e Navegação */
+header {
+    background-color: #5d4037;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #8d6e63;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 1.05rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #ffe082;
+    transition: 1s;
+}
+
+/* Conteúdo Principal */
+main {
+    max-width: 960px;
+    width: 90%;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    flex: 1;
+}
+
+h1, h2, h3 {
+    color: #cf9e93;
+    margin-bottom: 18px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* Listas e Imagens */
+ul, ol {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+.galeria {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.galeria img {
+    width: 30%;
+    min-width: 220px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 2px solid #d7ccc8;
+}
+
+/* Formulários */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+fieldset {
+    border: 1px solid #bcaaa4;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+legend {
+    font-weight: bold;
+    color: #5d4037;
+    padding: 0 8px;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-top: 8px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 4px;
+    border: 1px solid #bcaaa4;
+    border-radius: 4px;
+}
+
+.opcoes-inline label {
+    display: inline-block;
+    margin-right: 15px;
+    font-weight: normal;
+}
+
+button {
+    background-color: #5d4037;
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #3e2723;
+}
+
+/* Rodapé */
+footer {
+    background-color: #3e2723;
+    color: #d7ccc8;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}

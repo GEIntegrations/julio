@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria Pão Dourado - Cardápio e Preços</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Requisito VI: Estilização CSS Interna específica para a tabela -->
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th {
+            background-color: #5d4037;
+            color: #ffffff;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #8d6e63;
+        }
+        td {
+            padding: 10px 12px;
+            border: 1px solid #d7ccc8;
+        }
+        tr:nth-child(even) {
+            background-color: #f5ebe0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Padaria Artesanal Pão Dourado</h1>
+        <p>Tabela de Produtos, Horários de Fornada e Valores</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="conteudo.html">Nossa Arte</a>
+        <a href="dados.html">Cardápio e Preços</a>
+        <a href="cadastro.html">Clube Fidelidade</a>
+        <a href="contato.html">Localização</a>
+    </nav>
+
+    <main>
+        <h2>Cardápio Principal e Horários</h2>
+        <p>Confira abaixo nossos itens mais pedidos, o peso médio de cada unidade, o horário em que saem frescos do forno e o preço de balcão:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Produto</th>
+                    <th>Categoria</th>
+                    <th>Peso / Porção</th>
+                    <th>Horário da Fornada</th>
+                    <th>Preço</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Pão Italiano Rústico (Levain)</td>
+                    <td>Pães Artesanais</td>
+                    <td>600g</td>
+                    <td>07:00 e 16:00</td>
+                    <td>R$ 24,00</td>
+                </tr>
+                <tr>
+                    <td>Baguete Francesa Tradicional</td>
+                    <td>Pães Artesanais</td>
+                    <td>300g</td>
+                    <td>07:30 e 16:30</td>
+                    <td>R$ 12,50</td>
+                </tr>
+                <tr>
+                    <td>Croissant de Manteiga</td>
+                    <td>Folhados</td>
+                    <td>95g</td>
+                    <td>08:00 e 15:00</td>
+                    <td>R$ 14,00</td>
+                </tr>
+                <tr>
+                    <td>Pão de Queijo da Canastra</td>
+                    <td>Salgados</td>
+                    <td>80g (unidade)</td>
+                    <td>De hora em hora</td>
+                    <td>R$ 7,50</td>
+                </tr>
+                <tr>
+                    <td>Cappuccino Cremoso</td>
+                    <td>Cafeteria</td>
+                    <td>200ml</td>
+                    <td>Sob demanda</td>
+                    <td>R$ 11,00</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Padaria Pão Dourado - Projeto Final Web</p>
+    </footer>
+</body>
+</html>
